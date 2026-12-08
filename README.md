@@ -13,3 +13,12 @@ Update `sitemap.xml` and `robots.txt` from `example.org` to the deployed domain.
 The supplied QR image is displayed as provided. Financial statements and audit report are the supplied 2026 originals. The certificate image for Tribal Affairs includes its own private/self-issued disclaimer and is described accordingly.
 
 The scanned trust deed is not included in the public assets because it contains personal identity information. The registration number and date from the deed are shown in the registration section.
+
+
+## Representative photographs
+
+The three contextual photographs in the homepage, focus-area pages, program pages and gallery are licensed under the Unsplash License and are labeled as illustrative, not Foundation activity photographs:
+
+- Classroom: [Swastik Arora on Unsplash](https://unsplash.com/photos/a-group-of-young-children-sitting-in-a-classroom-nFx5TuNxz64)
+- Healthcare consultation: [National Cancer Institute on Unsplash](https://unsplash.com/photos/doctor-talking-to-patient-in-clinic-tl447mekwuQ)
+- Rural community: [Rohit Dey on Unsplash](https://unsplash.com/photos/group-of-women-and-children-in-a-rural-village-setting-eUvkh_78f98)
