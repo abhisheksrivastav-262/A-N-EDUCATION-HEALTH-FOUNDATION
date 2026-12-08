@@ -8,7 +8,7 @@ Run `python3 -m http.server 8000` from the project root and open `http://localho
 
 ## Before deployment
 
-Update `sitemap.xml` and `robots.txt` from `example.org` to the deployed domain. The contact and volunteer forms open a prefilled email draft; they do not send data to a backend.
+Update `sitemap.xml` and `robots.txt` from `example.org` to the deployed domain. The contact and volunteer enquiry forms open WhatsApp with the entered details addressed to +91 97248 46103. Visitors review and send the message in WhatsApp; the static site does not store or submit form data to a backend.
 
 The supplied QR image is displayed as provided. Financial statements and audit report are the supplied 2026 originals. The certificate image for Tribal Affairs includes its own private/self-issued disclaimer and is described accordingly.
 
